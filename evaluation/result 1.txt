@@ -1,0 +1,6 @@
+Audio file: voice_test1.mp4
+Model: Whisper base
+Language detected: Urdu
+Transcription successful: Yes
+Date: Feb 2026
+

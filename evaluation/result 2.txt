@@ -1,0 +1,6 @@
+Audio file: voice_test2.mp4
+Model: Whisper base
+Language detected: English
+Transcription successful: Yes
+Date: Feb 2026
+

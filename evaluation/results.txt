@@ -1,0 +1,5 @@
+Model: Whisper base
+Audio file: test.wav
+Transcription successful: Yes
+Language detected: English
+Date: Feb 25, 2026
